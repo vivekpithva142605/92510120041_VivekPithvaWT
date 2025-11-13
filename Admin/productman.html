@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="productman.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Product Management</title>
+</head>
+
+<body>
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "dashboard.html";
+        }
+    </script>
+    <header>
+        <div class="logo">Capify</div>
+        <div>
+            <p>logging by administrator</p>
+        </div>
+    </header>
+    <div class="container">
+        <nav class="sidebar">
+            <a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+            <a href="productman.html" style="color: lightgreen;"><i class="fa-solid fa-bag-shopping"></i>Product
+                Management</a>
+            <a href="orderman.html"><i class="fa-solid fa-note-sticky"></i>Order Management</a>
+            <a href="service.html"><i class="fa-solid fa-list-check"></i>Services</a>
+            <a href="registercus.html"><i class="fa-solid fa-user-plus"></i>Registered Customers</a>
+            <a href="socialmedia.html"><i class="fa-solid fa-thumbs-up"></i>Social Media</a>
+        </nav>
+        <main>
+            <div class="product-container">
+                <div class="header-line">
+                    <h2>View Products</h2>
+                    <a href="#" class="btn-add">Add Product</a>
+                </div>
+                <div class="top-bar">
+                    <div>
+                        Show
+                        <select>
+                            <option>10</option>
+                            <option>25</option>
+                            <option>50</option>
+                        </select>
+                        entries
+                    </div>
+                    <label>Search: <input type="text"></label>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Photo</th>
+                            <th>Product Name</th>
+                            <th>Old Price</th>
+                            <th>(C) Price</th>
+                            <th>Quantity</th>
+                            <th>Featured?</th>
+                            <th>Active?</th>
+                            <th>Category</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><img src="img/supersuede.png" alt="" class="photo"></td>
+                            <td>SUPER SUEDE</td>
+                            <td>$1350</td>
+                            <td>$900</td>
+                            <td>2</td>
+                            <td><span class="yes">Yes</span></td>
+                            <td><span class="yes">Yes</span></td>
+                            <td>Baseball Caps<br>EXCLUSIVE FOR GENTS AND LADISE<br> SUPER SUEDE</td>
+                            <td>
+                                <a href="#" class="btn-edit">Edit</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><img src="img/evolve.png" class="photo"></td>
+                            <td>EVOLVE</td>
+                            <td>$1450</td>
+                            <td>$1500</td>
+                            <td>1</td>
+                            <td><span class="yes">Yes</span></td>
+                            <td><span class="yes">Yes</span></td>
+                            <td>Snapback Caps<br>EXCLUSIVE FOR GENTS<br>EVOLVE</td>
+                            <td>
+                                <a href="#" class="btn-edit">Edit</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><img src="img/homerun.png" class="photo"></td>
+                            <td>HOME RUN</td>
+                            <td>$500</td>
+                            <td>$1000</td>
+                            <td>23</td>
+                            <td><span class="yes">Yes</span></td>
+                            <td><span class="yes">Yes</span></td>
+                            <td>Dad Caps<br>EXCLUSIVE FOR BOYS AND GIRLS<br>HOME RUN</td>
+                            <td>
+                                <a href="#" class="btn-edit">Edit</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><img src="img/foldablecampercapblack.png" class="photo"></td>
+                            <td>FOLDABLE CAMPER CAP // BLACK</td>
+                            <td>$900</td>
+                            <td>$2000</td>
+                            <td>10</td>
+                            <td><span class="yes">Yes</span></td>
+                            <td><span class="yes">Yes</span></td>
+                            <td>5 Panel Caps<br>EXCLUSIVE FOR GENTS<br>FOLDABLE CAMPER CAP // BLACK</td>
+                            <td>
+                                <a href="#" class="btn-edit">Edit</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><img src="img/dockerhat.png" class="photo"></td>
+                            <td>DOCKER HAT</td>
+                            <td>$1000</td>
+                            <td>$900</td>
+                            <td>5</td>
+                            <td><span class="yes">Yes</span></td>
+                            <td><span class="yes">Yes</span></td>
+                            <td>Docker<br>EXCLUSIVE FOR GENTS AND BOYS<br>DOCKER HAT</td>
+                            <td>
+                                <a href="#" class="btn-edit">Edit</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><img src="img/buckethatmilitary.png" class="photo"></td>
+                            <td>BUCKET HAT // MILITARY MONKEY</td>
+                            <td>$500</td>
+                            <td>$1000</td>
+                            <td>50</td>
+                            <td><span class="yes">Yes</span></td>
+                            <td><span class="yes">Yes</span></td>
+                            <td>Bucket<br>EXCLUSIVE FOR LADIES AND GIRLS<br>BUCKET HAT // MILITARY MONKEY</td>
+                            <td>
+                                <a href="#" class="btn-edit">Edit</a>
+                                <a href="#" class="btn-delete">Delete</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <footer>
+        <b>Managed By Capify &copy; 2025</b>
+    </footer>
+</body>
+
+</html>

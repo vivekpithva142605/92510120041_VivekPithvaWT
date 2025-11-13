@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="orderman.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Order Management</title>
+</head>
+
+<body>
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "dashboard.html";
+        }
+    </script>
+    <header>
+        <div class="logo">Capify</div>
+        <div>
+            <p>logging by administrator</p>
+        </div>
+    </header>
+    <div class="container">
+        <nav class="sidebar">
+            <a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+            <a href="productman.html"><i class="fa-solid fa-bag-shopping"></i>Product Management</a>
+            <a href="orderman.html" style="color: lightgreen;"><i class="fa-solid fa-note-sticky"></i>Order
+                Management</a>
+            <a href="service.html"><i class="fa-solid fa-list-check"></i>Services</a>
+            <a href="registercus.html"><i class="fa-solid fa-user-plus"></i>Registered Customers</a>
+            <a href="socialmedia.html"><i class="fa-solid fa-thumbs-up"></i>Social Media</a>
+        </nav>
+        <main>
+            <div class="orders-container">
+                <h2>View Orders</h2>
+                <div class="table-controls">
+                    <div class="show-entries">
+                        Show
+                        <select>
+                            <option>10</option>
+                            <option>25</option>
+                            <option>50</option>
+                            <option>100</option>
+                        </select>
+                        entries
+                    </div>
+                    <div class="search-box">
+                        <label>Search: <input type="text" placeholder="Search..."></label>
+                    </div>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Customer</th>
+                            <th>Product Details</th>
+                            <th>Payment Information</th>
+                            <th>Paid Amount</th>
+                            <th>Payment Status</th>
+                            <th>Shipping Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>
+                                <b>Id:</b> 13 <br>
+                                <b>Name:</b> John <br>
+                                <b>Email:</b> john@mail.com
+                            </td>
+                            <td>
+                                <b>Product:</b> SUPER SUEDE <br>
+                                <b>Color:</b> Gray <br>
+                                <b>Quantity:</b> 1, <b>Unit Price:</b> $900
+                            </td>
+                            <td>
+                                <b>Payment Method:</b> <span style="color:red;">Bank Deposit</span> <br>
+                                <b>Payment Id:</b> 1742614292 <br>
+                                <b>Date:</b> 2025-03-21 20:31:32 <br>
+                                <b>Transaction Information:</b> 1234
+                            </td>
+                            <td>$900</td>
+                            <td>Completed</td>
+                            <td>Completed</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>
+                                <b>Id:</b> 14 <br>
+                                <b>Name:</b> Devil <br>
+                                <b>Email:</b> devil@mail.com
+                            </td>
+                            <td>
+                                <b>Product:</b> HOMERUN <br>
+                                <b>Color:</b> Red <br>
+                                <b>Quantity:</b> 1, <b>Unit Price:</b>$1000
+                            </td>
+                            <td>
+                                <b>Payment Method:</b> <span style="color:red;">Bank Deposit</span> <br>
+                                <b>Payment Id:</b> 1741710578 <br>
+                                <b>Date:</b> 2023-01-11 08:29:38 <br>
+                                <b>Transaction Information:</b> 1234
+                            </td>
+                            <td>$1000</td>
+                            <td>Completed</td>
+                            <td>Completed</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>
+                                <b>Id:</b> 15 <br>
+                                <b>Name:</b> Suneo <br>
+                                <b>Email:</b> suneo@mail.com
+                            </td>
+                            <td>
+                                <b>Product:</b> DOCKER HAT <br>
+                                <b>Color:</b> Black <br>
+                                <b>Quantity:</b> 4, <b>Unit Price:</b>$900
+                            </td>
+                            <td>
+                                <b>Payment Method:</b> <span style="color:red;">Bank Deposit</span> <br>
+                                <b>Payment Id:</b> 1739204683 <br>
+                                <b>Date:</b> 2025-02-10 08:24:31 <br>
+                                <b>Transaction Information:</b> 1234
+                            </td>
+                            <td>$900</td>
+                            <td>Completed</td>
+                            <td>Pending <br><br>
+                                <button class="mark-btn">Mark Complete</button>
+                            </td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <footer>
+        <b>Managed By Capify &copy; 2025</b>
+    </footer>
+</body>
+
+</html>

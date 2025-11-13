@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="socialmedia.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Social Media</title>
+</head>
+
+<body>
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "dashboard.html";
+        }
+    </script>
+    <header>
+        <div class="logo">Capify</div>
+        <div>
+            <p>logging by administrator</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="sidebar">
+            <a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+            <a href="productman.html"><i class="fa-solid fa-bag-shopping"></i>Product Management</a>
+            <a href="orderman.html"><i class="fa-solid fa-note-sticky"></i>Order Management</a>
+            <a href="service.html"><i class="fa-solid fa-list-check"></i>Services</a>
+            <a href="registercus.html"><i class="fa-solid fa-user-plus"></i>Registered Customers</a>
+            <a href="socialmedia.html" style="color: lightgreen;"><i class="fa-solid fa-thumbs-up"></i>Social Media</a>
+        </nav>
+
+        <main>
+            <div class="form-container">
+                <h2>Social Media</h2>
+                <p class="note">
+                    If you do not want to show a social media in your front end page, just leave the input field blank.
+                </p>
+
+                <form>
+                    <div class="form-group"><label>Facebook</label><input type="url"
+                            placeholder="https://www.facebook.com/#"></div>
+                    <div class="form-group"><label>Twitter</label><input type="url"
+                            placeholder="https://www.twitter.com/#"></div>
+                    <div class="form-group"><label>LinkedIn</label><input type="url"></div>
+                    <div class="form-group"><label>Google Plus</label><input type="url"></div>
+                    <div class="form-group"><label>Pinterest</label><input type="url"></div>
+                    <div class="form-group"><label>YouTube</label><input type="url"
+                            placeholder="https://www.youtube.com/#"></div>
+                    <div class="form-group"><label>Instagram</label><input type="url"
+                            placeholder="https://www.instagram.com/#"></div>
+                    <div class="form-group"><label>Tumblr</label><input type="url"></div>
+                    <div class="form-group"><label>Flickr</label><input type="url"></div>
+                    <div class="form-group"><label>Reddit</label><input type="url"></div>
+                    <div class="form-group"><label>Snapchat</label><input type="url"></div>
+                    <div class="form-group"><label>WhatsApp</label><input type="url"
+                            placeholder="https://www.whatsapp.com/#"></div>
+                    <div class="form-group"><label>Quora</label><input type="url"></div>
+                    <div class="form-group"><label>StumbleUpon</label><input type="url"></div>
+                    <div class="form-group"><label>Delicious</label><input type="url"></div>
+                    <div class="form-group"><label>Digg</label><input type="url"></div>
+
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <b>Managed By Capify &copy; 2025</b>
+    </footer>
+</body>
+
+</html>

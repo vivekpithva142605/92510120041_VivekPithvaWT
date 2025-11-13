@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="service.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Services</title>
+</head>
+
+<body>
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "dashboard.html";
+        }
+    </script>
+    <header>
+        <div class="logo">Capify</div>
+        <div>
+            <p>logging by administrator</p>
+        </div>
+    </header>
+    <div class="container">
+        <nav class="sidebar">
+            <a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+            <a href="productman.html"><i class="fa-solid fa-bag-shopping"></i>Product Management</a>
+            <a href="orderman.html"><i class="fa-solid fa-note-sticky"></i>Order Management</a>
+            <a href="service.html" style="color: lightgreen;"><i class="fa-solid fa-list-check"></i>Services</a>
+            <a href="registercus.html"><i class="fa-solid fa-user-plus"></i>Registered Customers</a>
+            <a href="socialmedia.html"><i class="fa-solid fa-thumbs-up"></i>Social Media</a>
+        </nav>
+        <main>
+            <div class="service-header">
+                <h2>View Services</h2>
+                <button class="add-btn">Add Service</button>
+            </div>
+
+            <div class="table-top">
+                <label>Show
+                    <select>
+                        <option>10</option>
+                        <option>25</option>
+                        <option>50</option>
+                    </select> entries
+                </label>
+                <div class="search-box">
+                    <label>Search: <input type="text"></label>
+                </div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Photo</th>
+                        <th>Title</th>
+                        <th>Content</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><img src="img/easyreturns.png" alt="Easy Returns"></td>
+                        <td>Easy Returns</td>
+                        <td>Return any item before 15 days!</td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><img src="img/freeshipping.png" alt="Free Shipping"></td>
+                        <td>Free Shipping</td>
+                        <td>Enjoy free shipping inside US.</td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><img src="img/fastshipping.png" alt="Fast Shipping"></td>
+                        <td>Fast Shipping</td>
+                        <td>Items are shipped within 24 hours.</td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><img src="img/guarantee.png" alt="Fast Shipping"></td>
+                        <td>Satisfaction Guarantee</td>
+                        <td>We guarantee you with our quality satisfaction.</td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td><img src="img/securecheckout.png" alt="Fast Shipping"></td>
+                        <td>Secure Checkout</td>
+                        <td>Providing Secure Checkout Options for all</td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><img src="img/moneybackgaurantee.png" alt="Fast Shipping"></td>
+                        <td>Money Back Guarantee</td>
+                        <td>Offer money back guarantee on our products</td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+    <footer>
+        <b>Managed By Capify &copy; 2025</b>
+    </footer>
+</body>
+
+</html>

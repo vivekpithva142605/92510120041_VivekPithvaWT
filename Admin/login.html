@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <title>Admin Panel</title>
+</head>
+<body>
+  <header>
+    <div class="logo">Capify</div>
+    <div><p style="color: lightgreen; font-size: large; font-weight: 700;">Login</p></div>
+  </header>
+  <div class="container">
+    <nav class="sidebar">
+        <a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+        <a href="productman.html"><i class="fa-solid fa-bag-shopping"></i>Product Management</a>
+        <a href="orderman.html"><i class="fa-solid fa-note-sticky"></i>Order Management</a>
+        <a href="service.html"><i class="fa-solid fa-list-check"></i>Services</a>
+        <a href="registercus.html"><i class="fa-solid fa-user-plus"></i>Registered Customers</a>
+        <a href="socialmedia.html"><i class="fa-solid fa-thumbs-up"></i>Social Media</a>
+    </nav>
+    <section class="login-container">
+        <form id="loginForm">
+            <label for="email">Email Address <span>*</span></label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password <span>*</span></label>
+            <input type="password" id="password" name="password" required>
+
+            <input type="submit" name="btn" class="btn" value="Login">
+
+            <p class="forgot"><a href="#">Forget Password?</a></p>
+        </form>
+    </section>
+  </div>
+  <script src="login.js"></script>
+  <footer>
+    <b>Managed By Capify &copy; 2025</b>
+  </footer>
+</body>
+</html>

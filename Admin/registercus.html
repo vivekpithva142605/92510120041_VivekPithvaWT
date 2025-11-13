@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="registercus.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Registered Customers</title>
+</head>
+
+<body>
+    <script>
+        if (performance.navigation.type === performance.navigation.TYPE_RELOAD) {
+            window.location.href = "dashboard.html";
+        }
+    </script>
+    <header>
+        <div class="logo">Capify</div>
+        <div>
+            <p>logging by administrator</p>
+        </div>
+    </header>
+    <div class="container">
+        <nav class="sidebar">
+            <a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+            <a href="productman.html"><i class="fa-solid fa-bag-shopping"></i>Product Management</a>
+            <a href="orderman.html"><i class="fa-solid fa-note-sticky"></i>Order Management</a>
+            <a href="service.html"><i class="fa-solid fa-list-check"></i>Services</a>
+            <a href="registercus.html" style="color: lightgreen;"><i class="fa-solid fa-user-plus"></i>Registered
+                Customers</a>
+            <a href="socialmedia.html"><i class="fa-solid fa-thumbs-up"></i>Social Media</a>
+        </nav>
+        <main>
+            <div class="customers-container">
+                <h2>View Customers</h2>
+                <div class="table-controls">
+                    <div class="entries">
+                        Show
+                        <select>
+                            <option>10</option>
+                            <option>25</option>
+                            <option>50</option>
+                        </select>
+                        entries
+                    </div>
+                    <div class="search-box">
+                        Search: <input type="text">
+                    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Email Address</th>
+                            <th>Country, City, State</th>
+                            <th>Status</th>
+                            <th>Change Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>John</td>
+                            <td>john@mail.com</td>
+                            <td>India <br> Rajkot <br> Gujarat</td>
+                            <td>Active</td>
+                            <td><button class="status-btn">Change Status</button></td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Devil</td>
+                            <td>devil@mail.com</td>
+                            <td>India <br> Jamnagar <br> Gujarat</td>
+                            <td>Active</td>
+                            <td><button class="status-btn">Change Status</button></td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Suneo</td>
+                            <td>suneo@mail.com</td>
+                            <td>India <br> Rajkot <br> Gujarat</td>
+                            <td>Active</td>
+                            <td><button class="status-btn">Change Status</button></td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="table-footer">
+                    <p>Showing 1 to 3 of 3 entries</p>
+                    <div class="pagination">
+                        <button class="prev">Previous</button>
+                        <button class="active">1</button>
+                        <button class="next">Next</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer>
+        <b>Managed By Capify &copy; 2025</b>
+    </footer>
+</body>
+
+</html>
